@@ -1,0 +1,49 @@
+
+:root {
+  /* BACKGROUNDS */
+  --bg-primary: #171719;
+  --bg-secondary: #1D1D21;
+  --bg-card: #242429;
+  --bg-elevated: #2B2B32;
+
+  /* ACCENT */
+  --accent: #BBA6F5;
+  --accent-hover: #CBB9FF;
+  --accent-muted: #8975C0;
+  --accent-glow: rgba(187, 166, 245, 0.16);
+
+  /* TEXT */
+  --text-primary: #F0EDF5;
+  --text-secondary: #B5B0BD;
+  --text-muted: #817C89;
+
+  /* BORDERS */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-accent: rgba(187, 166, 245, 0.25);
+
+  /* TYPOGRAPHY */
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* FONT SIZES */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.5rem;
+  --text-display: clamp(3rem, 6vw, 5.5rem);
+
+  /* SPACING */
+  --section-space: 120px;
+  --container-width: 1200px;
+
+  /* EFFECTS */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+
+  --transition: 300ms ease;
+  --shadow-purple: 0 0 45px rgba(187, 166, 245, 0.12);
+}
